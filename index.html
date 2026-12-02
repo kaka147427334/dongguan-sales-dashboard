@@ -5,7 +5,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>深莞片区 销售日报 - 12月1日 · 版式 v17</title>
+<title>深莞片区 销售日报 - 12月1日 · 版式 v17.1</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
@@ -228,11 +228,14 @@ thead th.th-a05grp {
     background: #00796b !important;
     letter-spacing: 1px;
 }
-/* v17 年末降库专项：绿底（用户列头截图配色） */
+/* v17.1 锁单/降库表头底色与同行一致（取消浅绿浅蓝差色）；
+   年末降库专项整体加外围粗框（组头 + 左右两缘） */
 thead th.th-lockxc { background: #2e7d32 !important; letter-spacing: 1px; }
-thead th.th-destock { background: #2e7d32 !important; letter-spacing: 1px; }
-thead th.th-xcsub { background: #d9ead3 !important; font-size: 11px; font-weight: 600; }
-thead th.th-dksub { background: #cfe2f3 !important; font-size: 11px; font-weight: 600; }
+thead th.th-destock { background: #2e7d32 !important; letter-spacing: 1px; border: 2px solid #103d14 !important; }
+thead th.th-dk-l { border-left: 2px solid #103d14 !important; }
+thead th.th-dk-r { border-right: 2px solid #103d14 !important; }
+td.col-dk-l { border-left: 2px solid #103d14 !important; }
+td.col-dk-r { border-right: 2px solid #103d14 !important; }
 thead tr.a05-sub th {
     background: #26a69a !important;
     font-size: 11px;
@@ -386,9 +389,9 @@ th.col-weekly .wk-live {
 
 </tr>
 <tr>
-<th>昨日净增</th><th>净增目标</th><th title="本月累计退订台数（wb2 官方退订字段）；月净增 = 月新增 − 月累退单">月累退单</th><th>月净增<br>(扣退订)</th><th>达成率</th><th>片区份额</th><th class="th-xcsub" title="昨日现车锁单台数（《现车锁单占比-门店维度》col6）">现车锁单</th><th class="th-xcsub" title="现车锁单 ÷ 昨日新增锁单（分子/分母聚合）">占比</th>
+<th>昨日净增</th><th title="昨日现车锁单台数（《现车锁单占比-门店维度》col6）">昨日现车<br>锁单</th><th title="昨日现车锁单 ÷ 昨日新增锁单（分子/分母聚合）">昨日现车<br>锁单占比</th><th>净增目标</th><th title="本月累计退订台数（wb2 官方退订字段）；月净增 = 月新增 − 月累退单">月累退单</th><th>月净增<br>(扣退订)</th><th>达成率</th><th>片区份额</th>
 <th style="min-width:95px">月度交付<br>完成率</th><th style="min-width:95px" title="三个10 = A10+B10+C10（含A05口径）月累交付 ÷ 交付目标">三个10<br>完成率</th>
-<th class="th-dksub" title="月累现车交付 ÷ 月累交付量（分子/分母聚合）">月累现车<br>交付占比</th><th class="th-dksub">库存深度</th><th class="th-dksub" title="周初库存总量（有单+无单），《现车锁单占比-门店维度》col14">周初库存总量<br><span style="font-weight:400;font-size:10px">(有单+无单)</span></th><th class="th-dksub">本周已交付量</th><th class="th-dksub" title="本周已交付量 ÷ 周初库存总量">本周去化率</th>
+<th class="th-dk-l" title="月累现车交付 ÷ 月累交付量（分子/分母聚合）">月累现车<br>交付占比</th><th>库存深度</th><th title="周初库存总量（有单+无单），《现车锁单占比-门店维度》col14">周初库存总量<br><span style="font-weight:400;font-size:10px">(有单+无单)</span></th><th>本周已交付量</th><th class="th-dk-r" title="本周已交付量 ÷ 周初库存总量">本周去化率</th>
 
 </tr>
 </thead>
@@ -396,200 +399,200 @@ th.col-weekly .wk-live {
 <tr class="row-dongguan">
 <td class="col-name">深莞片区</td>
 <td>43</td>
+<td>22</td>
+<td>51.2%</td>
 <td>2415</td>
 <td>0</td>
 <td>43</td>
 <td>1.8%</td>
 <td>100.0%</td>
-<td>22</td>
-<td>51.2%</td>
 <td class="col-delach">0.2%</td>
 <td>0.2%</td>
-<td>66.7%</td>
+<td class="col-dk-l">66.7%</td>
 <td>1.6</td>
 <td>3114</td>
 <td>212</td>
-<td>6.8%</td>
+<td class="col-dk-r">6.8%</td>
 </tr>
 <tr class="row-city">
 <td class="col-name">东莞 · 方任昊</td>
 <td>18</td>
+<td>7</td>
+<td>38.9%</td>
 <td>1164</td>
 <td>0</td>
 <td>18</td>
 <td>1.5%</td>
 <td>41.9%</td>
-<td>7</td>
-<td>38.9%</td>
 <td class="col-delach">0.2%</td>
 <td>0.3%</td>
-<td>0.0%</td>
+<td class="col-dk-l">0.0%</td>
 <td>1.5</td>
 <td>1611</td>
 <td>143</td>
-<td>8.9%</td>
+<td class="col-dk-r">8.9%</td>
 </tr>
 <tr class="row-city">
 <td class="col-name">深圳北 · 罗捷</td>
 <td>12</td>
+<td>10</td>
+<td>83.3%</td>
 <td>696</td>
 <td>0</td>
 <td>12</td>
 <td>1.7%</td>
 <td>27.9%</td>
-<td>10</td>
-<td>83.3%</td>
 <td class="col-delach">0.2%</td>
 <td>0.3%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.9</td>
 <td>960</td>
 <td>43</td>
-<td>4.5%</td>
+<td class="col-dk-r">4.5%</td>
 </tr>
 <tr class="row-city">
 <td class="col-name">深圳中 · 郭天文</td>
 <td>13</td>
+<td>5</td>
+<td>38.5%</td>
 <td>555</td>
 <td>0</td>
 <td>13</td>
 <td>2.3%</td>
 <td>30.2%</td>
-<td>5</td>
-<td>38.5%</td>
 <td class="col-delach">0.5%</td>
 <td>0.0%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.4</td>
 <td>543</td>
 <td>26</td>
-<td>4.8%</td>
+<td class="col-dk-r">4.8%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">新易腾</td>
 <td>12</td>
+<td>10</td>
+<td>83.3%</td>
 <td>696</td>
 <td>0</td>
 <td>12</td>
 <td>1.7%</td>
 <td>27.9%</td>
-<td>10</td>
-<td>83.3%</td>
 <td class="col-delach">0.2%</td>
 <td>0.3%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.9</td>
 <td>960</td>
 <td>43</td>
-<td>4.5%</td>
+<td class="col-dk-r">4.5%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">东唐</td>
 <td>9</td>
+<td>2</td>
+<td>22.2%</td>
 <td>414</td>
 <td>0</td>
 <td>9</td>
 <td>2.2%</td>
 <td>20.9%</td>
-<td>2</td>
-<td>22.2%</td>
 <td class="col-delach">0.5%</td>
 <td class="rk-top">0.8%</td>
-<td>0.0%</td>
+<td class="col-dk-l">0.0%</td>
 <td>1.6</td>
 <td>660</td>
 <td>71</td>
-<td>10.8%</td>
+<td class="col-dk-r">10.8%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">一维</td>
 <td>7</td>
+<td>4</td>
+<td>57.1%</td>
 <td>350</td>
 <td>0</td>
 <td>7</td>
 <td>2.0%</td>
 <td>16.3%</td>
-<td>4</td>
-<td>57.1%</td>
 <td class="col-delach">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.5</td>
 <td>506</td>
 <td>33</td>
-<td>6.5%</td>
+<td class="col-dk-r">6.5%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">九兴</td>
 <td>9</td>
+<td>2</td>
+<td>22.2%</td>
 <td>280</td>
 <td>0</td>
 <td>9</td>
 <td class="rk-top">3.2%</td>
 <td>20.9%</td>
-<td>2</td>
-<td>22.2%</td>
 <td class="col-delach">0.3%</td>
 <td class="rk-bot">0.0%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.4</td>
 <td>239</td>
 <td>7</td>
-<td>2.9%</td>
+<td class="col-dk-r">2.9%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">标特</td>
 <td>4</td>
+<td>3</td>
+<td>75.0%</td>
 <td>275</td>
 <td>0</td>
 <td>4</td>
 <td>1.5%</td>
 <td>9.3%</td>
-<td>3</td>
-<td>75.0%</td>
 <td class="col-delach">0.7%</td>
 <td>0.0%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.4</td>
 <td>304</td>
 <td>19</td>
-<td>6.2%</td>
+<td class="col-dk-r">6.2%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">东富</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>198</td>
 <td>0</td>
 <td>1</td>
 <td class="rk-bot">0.5%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.4</td>
 <td>273</td>
 <td>33</td>
-<td>12.1%</td>
+<td class="col-dk-r">12.1%</td>
 </tr>
 <tr class="row-group">
 <td class="col-name">华跃</td>
 <td>1</td>
+<td>0</td>
+<td>0.0%</td>
 <td>118</td>
 <td>0</td>
 <td>1</td>
 <td>0.8%</td>
 <td>2.3%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.5</td>
 <td>171</td>
 <td>6</td>
-<td>3.5%</td>
+<td class="col-dk-r">3.5%</td>
 </tr>
 </tbody>
 </table>
@@ -612,9 +615,9 @@ th.col-weekly .wk-live {
 
 </tr>
 <tr>
-<th>昨日净增</th><th>净增目标</th><th title="本月累计退订台数（wb2 官方退订字段）；月净增 = 月新增 − 月累退单">月累退单</th><th>月净增<br>(扣退订)</th><th>达成率</th><th>片区份额</th><th class="th-xcsub" title="昨日现车锁单台数（《现车锁单占比-门店维度》col6）">现车锁单</th><th class="th-xcsub" title="现车锁单 ÷ 昨日新增锁单（分子/分母聚合）">占比</th>
+<th>昨日净增</th><th title="昨日现车锁单台数（《现车锁单占比-门店维度》col6）">昨日现车<br>锁单</th><th title="昨日现车锁单 ÷ 昨日新增锁单（分子/分母聚合）">昨日现车<br>锁单占比</th><th>净增目标</th><th title="本月累计退订台数（wb2 官方退订字段）；月净增 = 月新增 − 月累退单">月累退单</th><th>月净增<br>(扣退订)</th><th>达成率</th><th>片区份额</th>
 <th style="min-width:95px">月度交付<br>完成率</th><th style="min-width:95px" title="三个10 = A10+B10+C10（含A05口径）月累交付 ÷ 交付目标">三个10<br>完成率</th>
-<th class="th-dksub" title="月累现车交付 ÷ 月累交付量（分子/分母聚合）">月累现车<br>交付占比</th><th class="th-dksub">库存深度</th><th class="th-dksub" title="周初库存总量（有单+无单），《现车锁单占比-门店维度》col14">周初库存总量<br><span style="font-weight:400;font-size:10px">(有单+无单)</span></th><th class="th-dksub">本周已交付量</th><th class="th-dksub" title="本周已交付量 ÷ 周初库存总量">本周去化率</th>
+<th class="th-dk-l" title="月累现车交付 ÷ 月累交付量（分子/分母聚合）">月累现车<br>交付占比</th><th>库存深度</th><th title="周初库存总量（有单+无单），《现车锁单占比-门店维度》col14">周初库存总量<br><span style="font-weight:400;font-size:10px">(有单+无单)</span></th><th>本周已交付量</th><th class="th-dk-r" title="本周已交付量 ÷ 周初库存总量">本周去化率</th>
 
 </tr>
 </thead>
@@ -622,470 +625,470 @@ th.col-weekly .wk-live {
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">万国城旗舰店</td>
 <td>4</td>
+<td>4</td>
+<td>100.0%</td>
 <td>126</td>
 <td>0</td>
 <td>4</td>
 <td class="rk-top">3.2%</td>
 <td class="rk-top">9.3%</td>
-<td>4</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>2.49</td>
 <td>212</td>
 <td>9</td>
-<td>4.2%</td>
+<td class="col-dk-r">4.2%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">光明车城店</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>126</td>
 <td>0</td>
 <td>1</td>
 <td>0.8%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.67</td>
 <td>180</td>
 <td>6</td>
-<td>3.3%</td>
+<td class="col-dk-r">3.3%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">宝运达汽车城店</td>
 <td>2</td>
+<td>2</td>
+<td>100.0%</td>
 <td>126</td>
 <td>0</td>
 <td>2</td>
 <td>1.6%</td>
 <td>4.7%</td>
-<td>2</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.69</td>
 <td>166</td>
 <td>13</td>
-<td>7.8%</td>
+<td class="col-dk-r">7.8%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">远望车城店</td>
 <td>2</td>
+<td>1</td>
+<td>50.0%</td>
 <td>118</td>
 <td>0</td>
 <td>2</td>
 <td>1.7%</td>
 <td>4.7%</td>
-<td>1</td>
-<td>50.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.49</td>
 <td>144</td>
 <td>5</td>
-<td>3.5%</td>
+<td class="col-dk-r">3.5%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">龙华中心店</td>
 <td>2</td>
+<td>1</td>
+<td>50.0%</td>
 <td>96</td>
 <td>0</td>
 <td>2</td>
 <td>2.1%</td>
 <td>4.7%</td>
-<td>1</td>
-<td>50.0%</td>
 <td class="col-delach rk-top">1.1%</td>
 <td class="rk-top">1.9%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.83</td>
 <td>148</td>
 <td>8</td>
-<td>5.4%</td>
+<td class="col-dk-r">5.4%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">杰鹏车城店</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>76</td>
 <td>0</td>
 <td>1</td>
 <td>1.3%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>2.19</td>
 <td>88</td>
 <td>1</td>
-<td>1.1%</td>
+<td class="col-dk-r">1.1%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="新易腾">
 <td class="col-name">观澜湖新城店</td>
 <td class="zero-lock">0</td>
+<td>0</td>
+<td>-</td>
 <td>28</td>
 <td>0</td>
 <td>0</td>
 <td class="rk-bot">0.0%</td>
 <td class="rk-bot">0.0%</td>
-<td>0</td>
-<td>-</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.81</td>
 <td>22</td>
 <td>1</td>
-<td>4.5%</td>
+<td class="col-dk-r">4.5%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东唐">
 <td class="col-name">常朗路店</td>
 <td>2</td>
+<td>0</td>
+<td>0.0%</td>
 <td>131</td>
 <td>0</td>
 <td>2</td>
 <td>1.5%</td>
 <td>4.7%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.13</td>
 <td>172</td>
 <td>22</td>
-<td>12.8%</td>
+<td class="col-dk-r">12.8%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东唐">
 <td class="col-name">石排大道店</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>86</td>
 <td>0</td>
 <td>1</td>
 <td>1.2%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>2.20</td>
 <td>168</td>
 <td>13</td>
-<td>7.7%</td>
+<td class="col-dk-r">7.7%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东唐">
 <td class="col-name">松山湖店</td>
 <td>2</td>
+<td>1</td>
+<td>50.0%</td>
 <td>85</td>
 <td>0</td>
 <td>2</td>
 <td>2.4%</td>
 <td>4.7%</td>
-<td>1</td>
-<td>50.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.96</td>
 <td>146</td>
 <td>12</td>
-<td>8.2%</td>
+<td class="col-dk-r">8.2%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东唐">
 <td class="col-name">东城店</td>
 <td>1</td>
+<td>0</td>
+<td>0.0%</td>
 <td>79</td>
 <td>0</td>
 <td>1</td>
 <td>1.3%</td>
 <td>2.3%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach rk-top">2.5%</td>
 <td class="rk-top">4.1%</td>
-<td>0.0%</td>
+<td class="col-dk-l">0.0%</td>
 <td>1.38</td>
 <td>129</td>
 <td>22</td>
-<td>17.1%</td>
+<td class="col-dk-r">17.1%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东唐">
 <td class="col-name">企石店</td>
 <td>3</td>
+<td>0</td>
+<td>0.0%</td>
 <td>27</td>
 <td>0</td>
 <td>3</td>
 <td class="rk-top">11.1%</td>
 <td>7.0%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td class="rk-top">0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.05</td>
 <td>28</td>
 <td>2</td>
-<td>7.1%</td>
+<td class="col-dk-r">7.1%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东唐">
 <td class="col-name">高胜车城店</td>
 <td class="zero-lock">0</td>
+<td>0</td>
+<td>-</td>
 <td>6</td>
 <td>0</td>
 <td>0</td>
 <td class="rk-bot">0.0%</td>
 <td class="rk-bot">0.0%</td>
-<td>0</td>
-<td>-</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>4.53</td>
 <td>17</td>
 <td>0</td>
-<td>0.0%</td>
+<td class="col-dk-r">0.0%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="一维">
 <td class="col-name">莞太路店</td>
 <td>5</td>
+<td>3</td>
+<td>60.0%</td>
 <td>169</td>
 <td>0</td>
 <td>5</td>
 <td>3.0%</td>
 <td class="rk-top">11.6%</td>
-<td>3</td>
-<td>60.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.65</td>
 <td>270</td>
 <td>15</td>
-<td>5.6%</td>
+<td class="col-dk-r">5.6%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="一维">
 <td class="col-name">长安振安东路店</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>80</td>
 <td>0</td>
 <td>1</td>
 <td>1.2%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.69</td>
 <td>136</td>
 <td>7</td>
-<td>5.1%</td>
+<td class="col-dk-r">5.1%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="一维">
 <td class="col-name">厚街店</td>
 <td>1</td>
+<td>0</td>
+<td>0.0%</td>
 <td>54</td>
 <td>0</td>
 <td>1</td>
 <td>1.9%</td>
 <td>2.3%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>0.85</td>
 <td>44</td>
 <td>7</td>
-<td>15.9%</td>
+<td class="col-dk-r">15.9%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="一维">
 <td class="col-name">大岭山镇店</td>
 <td class="zero-lock">0</td>
+<td>0</td>
+<td>-</td>
 <td>47</td>
 <td>0</td>
 <td>0</td>
 <td>0.0%</td>
 <td>0.0%</td>
-<td>0</td>
-<td>-</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.35</td>
 <td>56</td>
 <td>4</td>
-<td>7.1%</td>
+<td class="col-dk-r">7.1%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="九兴">
 <td class="col-name">百世汽车城店</td>
 <td>4</td>
+<td>2</td>
+<td>50.0%</td>
 <td>138</td>
 <td>0</td>
 <td>4</td>
 <td>2.9%</td>
 <td class="rk-top">9.3%</td>
-<td>2</td>
-<td>50.0%</td>
 <td class="col-delach ach-pink">0.7%</td>
 <td class="rk-bot">0.0%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.49</td>
 <td>126</td>
 <td>5</td>
-<td>4.0%</td>
+<td class="col-dk-r">4.0%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="九兴">
 <td class="col-name">龙岗信义店</td>
 <td>2</td>
+<td>0</td>
+<td>0.0%</td>
 <td>75</td>
 <td>0</td>
 <td>2</td>
 <td>2.7%</td>
 <td>4.7%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach rk-bot">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.28</td>
 <td>67</td>
 <td>2</td>
-<td>3.0%</td>
+<td class="col-dk-r">3.0%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="九兴">
 <td class="col-name">锦龙大道店</td>
 <td>3</td>
+<td>0</td>
+<td>0.0%</td>
 <td>64</td>
 <td>0</td>
 <td>3</td>
 <td class="rk-top">4.7%</td>
 <td>7.0%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach rk-bot">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.33</td>
 <td>39</td>
 <td>0</td>
-<td>0.0%</td>
+<td class="col-dk-r">0.0%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="九兴">
 <td class="col-name">启创汽车城店</td>
 <td class="zero-lock">0</td>
+<td>0</td>
+<td>-</td>
 <td>3</td>
 <td>0</td>
 <td>0</td>
 <td class="rk-bot">0.0%</td>
 <td class="rk-bot">0.0%</td>
-<td>0</td>
-<td>-</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>0.47</td>
 <td>7</td>
 <td>0</td>
-<td>0.0%</td>
+<td class="col-dk-r">0.0%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="标特">
 <td class="col-name">南山嘉进隆店</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>137</td>
 <td>0</td>
 <td>1</td>
 <td>0.7%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.7%</td>
 <td class="rk-bot">0.0%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.37</td>
 <td>133</td>
 <td>8</td>
-<td>6.0%</td>
+<td class="col-dk-r">6.0%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="标特">
 <td class="col-name">福田瑞鹏达店</td>
 <td>2</td>
+<td>2</td>
+<td>100.0%</td>
 <td>69</td>
 <td>0</td>
 <td>2</td>
 <td>2.9%</td>
 <td>4.7%</td>
-<td>2</td>
-<td>100.0%</td>
 <td class="col-delach rk-top">1.3%</td>
 <td>0.0%</td>
-<td>100.0%</td>
+<td class="col-dk-l">100.0%</td>
 <td>1.20</td>
 <td>76</td>
 <td>3</td>
-<td>3.9%</td>
+<td class="col-dk-r">3.9%</td>
 </tr>
 <tr class="row-store" data-city="深圳" data-group="标特">
 <td class="col-name">芙蓉路店</td>
 <td>1</td>
+<td>0</td>
+<td>0.0%</td>
 <td>69</td>
 <td>0</td>
 <td>1</td>
 <td>1.4%</td>
 <td>2.3%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach rk-bot">0.0%</td>
 <td class="rk-bot">0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.87</td>
 <td>95</td>
 <td>8</td>
-<td>8.4%</td>
+<td class="col-dk-r">8.4%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="东富">
 <td class="col-name">寮步车城店</td>
 <td>1</td>
+<td>1</td>
+<td>100.0%</td>
 <td>198</td>
 <td>0</td>
 <td>1</td>
 <td>0.5%</td>
 <td>2.3%</td>
-<td>1</td>
-<td>100.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.40</td>
 <td>273</td>
 <td>33</td>
-<td>12.1%</td>
+<td class="col-dk-r">12.1%</td>
 </tr>
 <tr class="row-store" data-city="东莞" data-group="华跃">
 <td class="col-name">虎门车城店</td>
 <td>1</td>
+<td>0</td>
+<td>0.0%</td>
 <td>118</td>
 <td>0</td>
 <td>1</td>
 <td>0.8%</td>
 <td>2.3%</td>
-<td>0</td>
-<td>0.0%</td>
 <td class="col-delach ach-pink">0.0%</td>
 <td>0.0%</td>
-<td>-</td>
+<td class="col-dk-l">-</td>
 <td>1.49</td>
 <td>171</td>
 <td>6</td>
-<td>3.5%</td>
+<td class="col-dk-r">3.5%</td>
 </tr>
 </tbody>
 </table>
@@ -1116,7 +1119,7 @@ var DETAIL_COLS = 16;
 var GROUP_ORDER_JS = ["东唐", "一维", "华跃", "东富", "新易腾", "标特", "九兴"];
 var _detailRows = [];
 var _currentMode = 'city';           // 11/4 用户要求：门店明细默认按「分城市门店」呈现
-var ACH_COL = 5;            // 「达成率（锁单完成率）」列索引，随是否含昨日列变化
+var ACH_COL = 7;            // 「达成率（锁单完成率）」列索引，随是否含昨日列变化
 var _sortCol = null, _sortDir = -1;   // -1 = 首次点击降序(大→小)，1 = 升序
 function _indexHead() {
   var thead = document.getElementById('detail-head');
