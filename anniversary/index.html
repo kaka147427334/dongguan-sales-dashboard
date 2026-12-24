@@ -7,19 +7,20 @@
 <style>
   * { box-sizing: border-box; }
   body { margin:0; padding:0; background:#f0f2f5; font-family:"Microsoft YaHei","PingFang SC",sans-serif; color:#222; font-size:13px; }
-  .page { width:1180px; margin:0 auto; padding:18px 20px 40px; }
+  .page { width:1280px; margin:0 auto; padding:18px 20px 40px; }
   .hd { background:linear-gradient(135deg,#2e7d32,#43a047); color:#fff; border-radius:10px 10px 0 0; padding:18px 24px; }
   .hd h1 { margin:0; font-size:22px; letter-spacing:1px; }
   .hd .sub { margin-top:6px; font-size:13px; opacity:.92; }
   .hd .tag { display:inline-block; background:rgba(255,255,255,.2); padding:2px 10px; border-radius:12px; margin-right:8px; font-size:12px; }
-  .kpis { display:flex; gap:12px; margin:14px 0; }
-  .kpi { flex:1; background:#fff; border-radius:8px; padding:14px 16px; box-shadow:0 1px 4px rgba(0,0,0,.06); border-top:3px solid #43a047; }
+  .kpis { display:flex; gap:10px; margin:14px 0; }
+  .kpi { flex:1; background:#fff; border-radius:8px; padding:14px 14px; box-shadow:0 1px 4px rgba(0,0,0,.06); border-top:3px solid #43a047; }
   .kpi .lab { color:#666; font-size:12px; }
-  .kpi .val { font-size:24px; font-weight:700; color:#2e7d32; margin-top:4px; }
+  .kpi .val { font-size:23px; font-weight:700; color:#2e7d32; margin-top:4px; }
   .kpi .val em { font-style:normal; font-size:14px; color:#888; font-weight:400; }
   .kpi .hint { font-size:11px; color:#999; margin-top:3px; }
   .kpi.orange { border-top-color:#ff8f00; } .kpi.orange .val { color:#e65100; }
   .kpi.blue { border-top-color:#1a6ec0; } .kpi.blue .val { color:#1565c0; }
+  .kpi.teal { border-top-color:#00897b; } .kpi.teal .val { color:#00695c; }
   .kpi.gold { border-top-color:#c62828; } .kpi.gold .val { color:#c62828; }
   .toolbar { display:flex; align-items:center; justify-content:space-between; background:#fff; padding:10px 16px; border-radius:8px 8px 0 0; border-bottom:1px solid #d9e2d9; }
   .toolbar .fl { display:flex; align-items:center; gap:8px; }
@@ -34,9 +35,9 @@
   .card-h { padding:11px 18px; font-size:15px; font-weight:700; color:#2e7d32; background:#e8f5e9; border-bottom:2px solid #43a047; display:flex; justify-content:space-between; align-items:center; }
   .card-h small { font-weight:400; color:#666; font-size:12px; }
   table { width:100%; border-collapse:collapse; }
-  th,td { border:1px solid #d9e2d9; padding:7px 6px; text-align:center; }
+  th,td { border:1px solid #d9e2d9; padding:7px 5px; text-align:center; }
   thead th { background:#43a047; color:#fff; font-weight:600; font-size:12px; }
-  thead th.grp-a5 { background:#2e7d32; } thead th.grp-c10 { background:#388e3c; } thead th.grp-res { background:#1b5e20; }
+  thead th.grp-a5 { background:#2e7d32; } thead th.grp-b10 { background:#00897b; } thead th.grp-c10 { background:#388e3c; } thead th.grp-res { background:#1b5e20; }
   thead th.stage { background:#ef6c00; }
   thead th.inp { background:#1565c0; }
   tbody tr.row-store { background:#fff; }
@@ -54,8 +55,8 @@
   td.bold { font-weight:700; }
   .gbadge { display:inline-block; padding:2px 12px; border-radius:11px; font-size:12px; font-weight:700; background:#e8f5e9; color:#2e7d32; }
   .g-一维 { background:#e3f2fd; color:#1565c0; } .g-华跃 { background:#f3e5f5; color:#6a1b9a; } .g-东富 { background:#fff3e0; color:#e65100; }
-  .inwrap { position:relative; display:inline-block; width:66px; }
-  .nin { width:66px; padding:4px 4px; border:1.5px solid #90caf9; border-radius:4px; text-align:center; font-size:13px; font-weight:600; color:#0d47a1; background:#f5faff; outline:none; }
+  .inwrap { position:relative; display:inline-block; width:58px; }
+  .nin { width:58px; padding:4px 3px; border:1.5px solid #90caf9; border-radius:4px; text-align:center; font-size:13px; font-weight:600; color:#0d47a1; background:#f5faff; outline:none; }
   .nin:focus { border-color:#1565c0; background:#fff; box-shadow:0 0 0 2px rgba(21,101,192,.15); }
   .nin::placeholder { color:#bbb; font-weight:400; font-size:11px; }
   .ntext { display:none; position:absolute; inset:0; align-items:center; justify-content:center; font-weight:700; color:#0d47a1; }
@@ -84,7 +85,7 @@
     <h1>东莞区域 · 零跑十一周年感恩活动奖励测算看板</h1>
     <div class="sub">
       <span class="tag">激励周期 12/24–12/31（8天）</span>
-      <span class="tag">A05 / C10 超额交付激励</span>
+      <span class="tag">A05 / B10 / C10 超额交付激励</span>
       <span class="tag">经销商＝集团 · 集团合并考核</span>
       <span class="tag">按门店填报 → 集团合并计奖</span>
     </div>
@@ -96,6 +97,11 @@
       <div class="val">22 <em>台</em></div>
       <div class="hint">全月目标 97 台 · 超额 600 元/台</div>
     </div>
+    <div class="kpi teal">
+      <div class="lab">B10 · 阶段目标（×22%）</div>
+      <div class="val">20 <em>台</em></div>
+      <div class="hint">全月目标 92 台 · 超额 1500 元/台</div>
+    </div>
     <div class="kpi blue">
       <div class="lab">C10 · 阶段目标（×22%）</div>
       <div class="val">38 <em>台</em></div>
@@ -103,8 +109,8 @@
     </div>
     <div class="kpi orange">
       <div class="lab">合计 · 阶段目标（×22%）</div>
-      <div class="val">60 <em>台</em></div>
-      <div class="hint">A05 22 + C10 38 · 集团合并考核基数</div>
+      <div class="val">80 <em>台</em></div>
+      <div class="hint">A05 22 + B10 20 + C10 38</div>
     </div>
     <div class="kpi gold">
       <div class="lab">预估奖励总额（集团合并口径）</div>
@@ -122,9 +128,10 @@
     <table>
       <thead>
         <tr>
-          <th rowspan="2" style="min-width:118px">集团 / 门店编码</th>
-          <th rowspan="2" style="min-width:210px">集团（经销商）／门店</th>
+          <th rowspan="2" style="min-width:110px">集团 / 门店编码</th>
+          <th rowspan="2" style="min-width:200px">集团（经销商）／门店</th>
           <th colspan="3" class="grp-a5">A05（超额 600 元/台）</th>
+          <th colspan="3" class="grp-b10">B10（超额 1500 元/台）</th>
           <th colspan="3" class="grp-c10">C10 / C10增程（超额 1500 元/台）</th>
           <th rowspan="2" class="grp-res">集团超标判定</th>
           <th rowspan="2" class="grp-res">集团预估奖励</th>
@@ -132,210 +139,160 @@
         <tr>
           <th>月度目标</th><th class="stage">阶段22%</th><th class="inp">预计交付</th>
           <th>月度目标</th><th class="stage">阶段22%</th><th class="inp">预计交付</th>
+          <th>月度目标</th><th class="stage">阶段22%</th><th class="inp">预计交付</th>
         </tr>
       </thead>
       <tbody id="dealer-body">
-    <tr class="row-group" data-group="东唐" data-a5s="8" data-c10s="13">
+    <tr class="row-group" data-group="东唐" data-a5s="8" data-b10s="7" data-c10s="13">
       <td class="gname"><span class="gbadge g-东唐">东唐集团</span></td>
       <td class="sname grp-total-lab">集团合计（7 店）</td>
-      <td class="num">35</td>
-      <td class="num stage">8</td>
-      <td class="num g-in" data-role="a5">0</td>
-      <td class="num">63</td>
-      <td class="num stage">13</td>
-      <td class="num g-in" data-role="c10">0</td>
+      <td class="num">35</td><td class="num stage">8</td><td class="num g-in" data-role="a5">0</td>
+      <td class="num">34</td><td class="num stage">7</td><td class="num g-in" data-role="b10">0</td>
+      <td class="num">63</td><td class="num stage">13</td><td class="num g-in" data-role="c10">0</td>
       <td class="g-status">未超标</td>
       <td class="num g-bonus bold">¥0</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="12" data-a5s="3" data-c10t="20" data-c10s="4">
+    <tr class="row-store" data-group="东唐" data-a5t="12" data-a5s="3" data-b10t="11" data-b10s="2" data-c10t="20" data-c10s="4">
       <td class="code">769016</td>
       <td class="sname store-name">↳ 东莞零跑中心常朗路店</td>
-      <td class="num">12</td>
-      <td class="num stage">3</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769016" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">20</td>
-      <td class="num stage">4</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769016" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">12</td><td class="num stage">3</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769016" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">11</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769016" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">20</td><td class="num stage">4</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769016" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="8" data-a5s="2" data-c10t="15" data-c10s="3">
+    <tr class="row-store" data-group="东唐" data-a5t="8" data-a5s="2" data-b10t="8" data-b10s="2" data-c10t="15" data-c10s="3">
       <td class="code">769017</td>
       <td class="sname store-name">↳ 东莞体验中心松山湖店</td>
-      <td class="num">8</td>
-      <td class="num stage">2</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769017" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">15</td>
-      <td class="num stage">3</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769017" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769017" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769017" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">15</td><td class="num stage">3</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769017" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="8" data-a5s="2" data-c10t="15" data-c10s="3">
+    <tr class="row-store" data-group="东唐" data-a5t="8" data-a5s="2" data-b10t="8" data-b10s="2" data-c10t="15" data-c10s="3">
       <td class="code">769018</td>
       <td class="sname store-name">↳ 东莞体验中心石排大道店</td>
-      <td class="num">8</td>
-      <td class="num stage">2</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769018" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">15</td>
-      <td class="num stage">3</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769018" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769018" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769018" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">15</td><td class="num stage">3</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769018" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="4" data-a5s="1" data-c10t="8" data-c10s="2">
+    <tr class="row-store" data-group="东唐" data-a5t="4" data-a5s="1" data-b10t="4" data-b10s="1" data-c10t="8" data-c10s="2">
       <td class="code">769021</td>
       <td class="sname store-name">↳ 东莞体验中心东城店</td>
-      <td class="num">4</td>
-      <td class="num stage">1</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769021" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">8</td>
-      <td class="num stage">2</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769021" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">4</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769021" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">4</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769021" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769021" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="2" data-a5s="0" data-c10t="4" data-c10s="1">
+    <tr class="row-store" data-group="东唐" data-a5t="2" data-a5s="0" data-b10t="2" data-b10s="0" data-c10t="4" data-c10s="1">
       <td class="code">769024</td>
       <td class="sname store-name">↳ 东莞体验中心企石店</td>
-      <td class="num">2</td>
-      <td class="num stage">0</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769024" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">4</td>
-      <td class="num stage">1</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769024" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">2</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769024" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">2</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769024" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">4</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769024" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="1" data-a5s="0" data-c10t="1" data-c10s="0">
+    <tr class="row-store" data-group="东唐" data-a5t="1" data-a5s="0" data-b10t="1" data-b10s="0" data-c10t="1" data-c10s="0">
       <td class="code">769023</td>
       <td class="sname store-name">↳ 东莞体验中心高胜车城店</td>
-      <td class="num">1</td>
-      <td class="num stage">0</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769023" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">1</td>
-      <td class="num stage">0</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769023" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">1</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769023" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">1</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769023" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">1</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769023" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="东唐" data-a5t="0" data-a5s="0" data-c10t="0" data-c10s="0">
+    <tr class="row-store" data-group="东唐" data-a5t="0" data-a5s="0" data-b10t="0" data-b10s="0" data-c10t="0" data-c10s="0">
       <td class="code">769026</td>
       <td class="sname store-name">↳ 东莞体验中心高胜车城店</td>
-      <td class="num">0</td>
-      <td class="num stage">0</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769026" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">0</td>
-      <td class="num stage">0</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769026" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">0</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769026" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">0</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769026" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">0</td><td class="num stage">0</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769026" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-group" data-group="一维" data-a5s="8" data-c10s="13">
+    <tr class="row-group" data-group="一维" data-a5s="8" data-b10s="7" data-c10s="13">
       <td class="gname"><span class="gbadge g-一维">一维集团</span></td>
       <td class="sname grp-total-lab">集团合计（4 店）</td>
-      <td class="num">33</td>
-      <td class="num stage">8</td>
-      <td class="num g-in" data-role="a5">0</td>
-      <td class="num">59</td>
-      <td class="num stage">13</td>
-      <td class="num g-in" data-role="c10">0</td>
+      <td class="num">33</td><td class="num stage">8</td><td class="num g-in" data-role="a5">0</td>
+      <td class="num">30</td><td class="num stage">7</td><td class="num g-in" data-role="b10">0</td>
+      <td class="num">59</td><td class="num stage">13</td><td class="num g-in" data-role="c10">0</td>
       <td class="g-status">未超标</td>
       <td class="num g-bonus bold">¥0</td>
     </tr>
-    <tr class="row-store" data-group="一维" data-a5t="17" data-a5s="4" data-c10t="30" data-c10s="7">
+    <tr class="row-store" data-group="一维" data-a5t="17" data-a5s="4" data-b10t="15" data-b10s="3" data-c10t="30" data-c10s="7">
       <td class="code">44S05SC</td>
       <td class="sname store-name">↳ 东莞零跑中心莞太路店</td>
-      <td class="num">17</td>
-      <td class="num stage">4</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="44S05SC" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">30</td>
-      <td class="num stage">7</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="44S05SC" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">17</td><td class="num stage">4</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="44S05SC" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">15</td><td class="num stage">3</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="44S05SC" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">30</td><td class="num stage">7</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="44S05SC" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="一维" data-a5t="9" data-a5s="2" data-c10t="15" data-c10s="3">
+    <tr class="row-store" data-group="一维" data-a5t="9" data-a5s="2" data-b10t="8" data-b10s="2" data-c10t="15" data-c10s="3">
       <td class="code">769007</td>
       <td class="sname store-name">↳ 东莞零跑中心长安振安东路店</td>
-      <td class="num">9</td>
-      <td class="num stage">2</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769007" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">15</td>
-      <td class="num stage">3</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769007" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">9</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769007" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769007" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">15</td><td class="num stage">3</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769007" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="一维" data-a5t="4" data-a5s="1" data-c10t="8" data-c10s="2">
+    <tr class="row-store" data-group="一维" data-a5t="4" data-a5s="1" data-b10t="4" data-b10s="1" data-c10t="8" data-c10s="2">
       <td class="code">769003</td>
       <td class="sname store-name">↳ 东莞体验中心厚街店</td>
-      <td class="num">4</td>
-      <td class="num stage">1</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769003" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">8</td>
-      <td class="num stage">2</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769003" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">4</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769003" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">4</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769003" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">8</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769003" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-store" data-group="一维" data-a5t="3" data-a5s="1" data-c10t="6" data-c10s="1">
+    <tr class="row-store" data-group="一维" data-a5t="3" data-a5s="1" data-b10t="3" data-b10s="1" data-c10t="6" data-c10s="1">
       <td class="code">769022</td>
       <td class="sname store-name">↳ 东莞体验中心大岭山镇店</td>
-      <td class="num">3</td>
-      <td class="num stage">1</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769022" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">6</td>
-      <td class="num stage">1</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769022" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">3</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769022" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">3</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769022" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">6</td><td class="num stage">1</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769022" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-group" data-group="华跃" data-a5s="2" data-c10s="5">
+    <tr class="row-group" data-group="华跃" data-a5s="2" data-b10s="2" data-c10s="5">
       <td class="gname"><span class="gbadge g-华跃">华跃集团</span></td>
       <td class="sname grp-total-lab">集团合计（1 店）</td>
-      <td class="num">11</td>
-      <td class="num stage">2</td>
-      <td class="num g-in" data-role="a5">0</td>
-      <td class="num">21</td>
-      <td class="num stage">5</td>
-      <td class="num g-in" data-role="c10">0</td>
+      <td class="num">11</td><td class="num stage">2</td><td class="num g-in" data-role="a5">0</td>
+      <td class="num">11</td><td class="num stage">2</td><td class="num g-in" data-role="b10">0</td>
+      <td class="num">21</td><td class="num stage">5</td><td class="num g-in" data-role="c10">0</td>
       <td class="g-status">未超标</td>
       <td class="num g-bonus bold">¥0</td>
     </tr>
-    <tr class="row-store" data-group="华跃" data-a5t="11" data-a5s="2" data-c10t="21" data-c10s="5">
+    <tr class="row-store" data-group="华跃" data-a5t="11" data-a5s="2" data-b10t="11" data-b10s="2" data-c10t="21" data-c10s="5">
       <td class="code">769015</td>
       <td class="sname store-name">↳ 东莞零跑中心虎门车城店</td>
-      <td class="num">11</td>
-      <td class="num stage">2</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">21</td>
-      <td class="num stage">5</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">11</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">11</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">21</td><td class="num stage">5</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
-    <tr class="row-group" data-group="东富" data-a5s="4" data-c10s="7">
+    <tr class="row-group" data-group="东富" data-a5s="4" data-b10s="4" data-c10s="7">
       <td class="gname"><span class="gbadge g-东富">东富集团</span></td>
       <td class="sname grp-total-lab">集团合计（1 店）</td>
-      <td class="num">18</td>
-      <td class="num stage">4</td>
-      <td class="num g-in" data-role="a5">0</td>
-      <td class="num">33</td>
-      <td class="num stage">7</td>
-      <td class="num g-in" data-role="c10">0</td>
+      <td class="num">18</td><td class="num stage">4</td><td class="num g-in" data-role="a5">0</td>
+      <td class="num">17</td><td class="num stage">4</td><td class="num g-in" data-role="b10">0</td>
+      <td class="num">33</td><td class="num stage">7</td><td class="num g-in" data-role="c10">0</td>
       <td class="g-status">未超标</td>
       <td class="num g-bonus bold">¥0</td>
     </tr>
-    <tr class="row-store" data-group="东富" data-a5t="18" data-a5s="4" data-c10t="33" data-c10s="7">
+    <tr class="row-store" data-group="东富" data-a5t="18" data-a5s="4" data-b10t="17" data-b10s="4" data-c10t="33" data-c10s="7">
       <td class="code">769013</td>
       <td class="sname store-name">↳ 东莞零跑中心寮步车城店</td>
-      <td class="num">18</td>
-      <td class="num stage">4</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769013" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">33</td>
-      <td class="num stage">7</td>
-      <td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769013" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">18</td><td class="num stage">4</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769013" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">17</td><td class="num stage">4</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769013" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">33</td><td class="num stage">7</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769013" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr>
@@ -344,6 +301,9 @@
           <td class="num" id="sum-a5t">97</td>
           <td class="num" id="sum-a5s">22</td>
           <td class="num" id="sum-a5in">0</td>
+          <td class="num" id="sum-b10t">92</td>
+          <td class="num" id="sum-b10s">20</td>
+          <td class="num" id="sum-b10in">0</td>
           <td class="num" id="sum-c10t">176</td>
           <td class="num" id="sum-c10s">38</td>
           <td class="num" id="sum-c10in">0</td>
@@ -363,70 +323,76 @@
       <li><b>集团合并考核（核心）</b>：政策按<b>集团</b>计算与奖励，非单店考核。先把集团内所有门店的预计交付与阶段目标<b>分别加总</b>，再对<b>集团整体超出阶段目标的部分</b>计提奖励；集团内门店之间可互相调剂，门店行不单独计奖。</li>
       <li><b>开关项</b>：11–12月全车系交付目标完成率 ≥ 80%。</li>
     </ul>
-    <div class="formula"><b>测算公式（集团 g）</b>：A05奖励 = max(0, <b>Σ</b>集团A05预计交付 − <b>Σ</b>集团A05阶段目标) × 600；C10奖励 = max(0, <b>Σ</b>集团C10预计交付 − <b>Σ</b>集团C10阶段目标) × 1500；集团预估奖励 = 二者之和。在蓝色格按门店填报，系统自动汇总至集团并判定是否超标。</div>
-    <div class="warn">⚠️ <b>口径说明</b>：本看板为预计交付试算，实际奖励以周期结束实际交付为准；骏威集团已按要求删除；B10 分车系目标本次截图未提供，未纳入，如需补入请提供各店 B10 全月交付目标。</div>
+    <div class="formula"><b>测算公式（集团 g）</b>：各车系奖励 = max(0, <b>Σ</b>集团该车系预计交付 − <b>Σ</b>集团该车系阶段目标) × 单车激励（A05 600 / B10 1500 / C10 1500）；集团预估奖励 = A05 + B10 + C10 三车系之和。在蓝色格按门店填报，系统自动汇总至集团并判定是否超标。</div>
+    <div class="warn">⚠️ <b>口径说明</b>：本看板为预计交付试算，实际奖励以周期结束实际交付为准；骏威集团已按要求删除；A05 / B10 / C10 三车系分店目标均取自对应 BI 交付目标截图。</div>
   </div>
 
   <div class="foot">东莞区域 · 十一周年感恩活动奖励测算看板 · 门店→集团映射沿用每日销售日报 · 生成于 2026-12-24</div>
 </div>
 <button class="btn" onclick="snapshot()">📷 一键生成整页截图</button>
 <script>
-var PRIZE = {'a5': 600, 'c10': 1500};
+var PRIZE = {'a5': 600, 'b10': 1500, 'c10': 1500};
+var MODELS = ['a5', 'b10', 'c10'];
 var GROUPS = ["东唐","一维","华跃","东富"];
 function fmt(n) { return '¥' + Math.round(n).toLocaleString('zh-CN'); }
 function recalc() {
   var stats = {};
-  GROUPS.forEach(function(g) { stats[g] = {a5t:0,a5s:0,c10t:0,c10s:0,a5in:0,c10in:0}; });
+  GROUPS.forEach(function(g) {
+    stats[g] = {a5t:0,a5s:0,b10t:0,b10s:0,c10t:0,c10s:0,a5in:0,b10in:0,c10in:0};
+  });
   // 1) 遍历门店行：累加到所属集团，并同步镜像文本
   document.querySelectorAll('#dealer-body tr.row-store').forEach(function(tr) {
     var g = tr.dataset.group;
-    var a5in = +tr.querySelector('input[data-role=a5]').value || 0;
-    var c10in = +tr.querySelector('input[data-role=c10]').value || 0;
-    tr.querySelectorAll('.inwrap').forEach(function(w) {
-      w.querySelector('.ntext').textContent = w.querySelector('input').value || '0';
+    MODELS.forEach(function(m) {
+      var inp = tr.querySelector('input[data-role=' + m + ']');
+      stats[g][m + 'in'] += +inp.value || 0;
+      stats[g][m + 't'] += +tr.dataset[m + 't'];
+      stats[g][m + 's'] += +tr.dataset[m + 's'];
+      var w = inp.closest('.inwrap');
+      w.querySelector('.ntext').textContent = inp.value || '0';
     });
-    stats[g].a5t += +tr.dataset.a5t; stats[g].a5s += +tr.dataset.a5s;
-    stats[g].c10t += +tr.dataset.c10t; stats[g].c10s += +tr.dataset.c10s;
-    stats[g].a5in += a5in; stats[g].c10in += c10in;
   });
   // 2) 按集团合并口径计算超标与奖励，更新集团汇总行
-  var gBonus = {}, gOver = {}, gEx = {};
+  var gBonus = {}, gOver = {};
   document.querySelectorAll('#dealer-body tr.row-group').forEach(function(tr) {
     var g = tr.dataset.group, st = stats[g];
-    var a5ex = Math.max(0, st.a5in - st.a5s), c10ex = Math.max(0, st.c10in - st.c10s);
-    var a5b = a5ex * PRIZE.a5, c10b = c10ex * PRIZE.c10;
-    gBonus[g] = a5b + c10b; gEx[g] = {a5:a5ex, c10:c10ex};
-    gOver[g] = (a5ex > 0 || c10ex > 0);
+    var ex = {}, bonus = 0;
+    MODELS.forEach(function(m) {
+      ex[m] = Math.max(0, st[m + 'in'] - st[m + 's']);
+      bonus += ex[m] * PRIZE[m];
+    });
+    gBonus[g] = bonus;
+    gOver[g] = (ex.a5 > 0 || ex.b10 > 0 || ex.c10 > 0);
     var cells = tr.querySelectorAll('td.g-in');
-    cells[0].textContent = st.a5in; cells[1].textContent = st.c10in;
+    MODELS.forEach(function(m, i) { cells[i].textContent = st[m + 'in']; });
     var stat = tr.querySelector('.g-status');
     if (gOver[g]) {
       var parts = [];
-      if (a5ex > 0) parts.push('A05超' + a5ex + '台');
-      if (c10ex > 0) parts.push('C10超' + c10ex + '台');
+      MODELS.forEach(function(m) {
+        if (ex[m] > 0) parts.push(m.toUpperCase() + '超' + ex[m] + '台');
+      });
       stat.className = 'g-status over';
       stat.innerHTML = '已超标<small>' + parts.join(' · ') + '</small>';
     } else {
       stat.className = 'g-status'; stat.textContent = '未超标';
     }
-    tr.querySelector('.g-bonus').textContent = fmt(gBonus[g]);
+    tr.querySelector('.g-bonus').textContent = fmt(bonus);
   });
   // 3) 合计行（仅统计当前可见集团）
-  var sum = {a5t:0,a5s:0,c10t:0,c10s:0,a5in:0,c10in:0,bonus:0,over:0,shown:0};
+  var sum = {bonus:0, over:0, shown:0};
+  MODELS.forEach(function(m) { sum[m + 't'] = 0; sum[m + 's'] = 0; sum[m + 'in'] = 0; });
   document.querySelectorAll('#dealer-body tr.row-group').forEach(function(tr) {
     if (tr.style.display === 'none') return;
     var g = tr.dataset.group, st = stats[g];
     sum.shown++;
-    sum.a5t += st.a5t; sum.a5s += st.a5s; sum.c10t += st.c10t; sum.c10s += st.c10s;
-    sum.a5in += st.a5in; sum.c10in += st.c10in;
+    MODELS.forEach(function(m) { sum[m + 't'] += st[m + 't']; sum[m + 's'] += st[m + 's']; sum[m + 'in'] += st[m + 'in']; });
     sum.bonus += gBonus[g]; if (gOver[g]) sum.over++;
   });
-  document.getElementById('sum-a5t').textContent = sum.a5t;
-  document.getElementById('sum-a5s').textContent = sum.a5s;
-  document.getElementById('sum-a5in').textContent = sum.a5in;
-  document.getElementById('sum-c10t').textContent = sum.c10t;
-  document.getElementById('sum-c10s').textContent = sum.c10s;
-  document.getElementById('sum-c10in').textContent = sum.c10in;
+  MODELS.forEach(function(m) {
+    document.getElementById('sum-' + m + 't').textContent = sum[m + 't'];
+    document.getElementById('sum-' + m + 's').textContent = sum[m + 's'];
+    document.getElementById('sum-' + m + 'in').textContent = sum[m + 'in'];
+  });
   document.getElementById('sum-total').textContent = fmt(sum.bonus);
   document.getElementById('sum-status').textContent = '超标集团 ' + sum.over + ' 个';
   document.getElementById('sum-status').className = 'g-status' + (sum.over ? ' over' : '');
