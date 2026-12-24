@@ -152,12 +152,12 @@
       <td class="g-status">未超标</td>
       <td class="num g-bonus bold">¥0</td>
     </tr>
-    <tr class="row-store" data-group="华跃" data-a5t="11" data-a5s="2" data-b10t="11" data-b10s="2" data-c10t="21" data-c10s="5">
+    <tr class="row-store" data-group="华跃" data-a5t="11" data-b10t="11" data-c10t="21">
       <td class="code">769015</td>
       <td class="sname store-name">↳ 东莞零跑中心虎门车城店</td>
-      <td class="num">11</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">11</td><td class="num stage">2</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
-      <td class="num">21</td><td class="num stage">5</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">11</td><td class="num muted">—</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="a5" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">11</td><td class="num muted">—</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="b10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
+      <td class="num">21</td><td class="num muted">—</td><td class="in-cell"><div class="inwrap"><input class="nin" type="number" min="0" step="1" data-role="c10" data-code="769015" value="" placeholder="输入" oninput="recalc()"><span class="ntext"></span></div></td>
       <td class="muted">合并考核</td>
       <td class="num muted">—</td>
     </tr><tr class="row-total" id="total-row">
@@ -182,11 +182,11 @@
     <ul>
       <li><b>激励周期</b>：2026年12月24日–31日，共 8 天，按周期内超额交付台数核算。</li>
       <li><b>单车激励</b>：分车系交付目标达成超 100% 部分的车辆，<b>A05 每台 600 元</b>、<b>B10 / C10 每台 1500 元</b>，以返利形式兑付。</li>
-      <li><b>阶段目标</b>：12/24–31 分车系交付目标 = 12月全月分车系交付目标 × 22%（四舍五入取整，逐店算再汇总为集团目标）。</li>
-      <li><b>集团合并考核（核心）</b>：政策按<b>集团</b>计算与奖励，非单店考核。先把集团内所有门店的预计交付与阶段目标<b>分别加总</b>，再对<b>集团整体超出阶段目标的部分</b>计提奖励；集团内门店之间可互相调剂，门店行不单独计奖。</li>
+      <li><b>阶段目标（按集团合计口径四舍五入）</b>：12/24–31 分车系交付目标 = 12月全月分车系交付目标 × 22%，<b>先汇总集团全月目标、再统一四舍五入取整</b>得到集团阶段目标（非逐店四舍五入后相加），因此阶段目标仅按集团核定、门店行不单列。</li>
+      <li><b>集团合并考核（核心）</b>：政策按<b>集团</b>计算与奖励，非单店考核。先把集团内所有门店的预计交付<b>加总</b>，再对<b>集团整体超出阶段目标的部分</b>计提奖励；集团内门店之间可互相调剂，门店行不单独计奖。</li>
       <li><b>开关项</b>：11–12月全车系交付目标完成率 ≥ 80%。</li>
     </ul>
-    <div class="formula"><b>测算公式（集团 g）</b>：各车系奖励 = max(0, <b>Σ</b>集团该车系预计交付 − <b>Σ</b>集团该车系阶段目标) × 单车激励（A05 600 / B10 1500 / C10 1500）；集团预估奖励 = A05 + B10 + C10 三车系之和。在蓝色格按门店填报，系统自动汇总至集团并判定是否超标。</div>
+    <div class="formula"><b>测算公式（集团 g）</b>：各车系奖励 = max(0, <b>Σ</b>集团该车系预计交付 − 集团该车系阶段目标) × 单车激励（A05 600 / B10 1500 / C10 1500）；集团阶段目标 = 集团全月目标合计 × 22% 后统一四舍五入；集团预估奖励 = A05 + B10 + C10 三车系之和。在蓝色格按门店填报，系统自动汇总至集团并判定是否超标。</div>
     <div class="warn">⚠️ <b>口径说明</b>：本看板为预计交付试算，实际奖励以周期结束实际交付为准；骏威集团已按要求删除；A05 / B10 / C10 三车系分店目标均取自对应 BI 交付目标截图。</div>
   </div>
 
@@ -203,17 +203,21 @@ function recalc() {
   GROUPS.forEach(function(g) {
     stats[g] = {a5t:0,a5s:0,b10t:0,b10s:0,c10t:0,c10s:0,a5in:0,b10in:0,c10in:0};
   });
-  // 1) 遍历门店行：累加到所属集团，并同步镜像文本
+  // 1) 遍历门店行：累加预计交付与月度目标到所属集团，并同步镜像文本
   document.querySelectorAll('#dealer-body tr.row-store').forEach(function(tr) {
     var g = tr.dataset.group;
     MODELS.forEach(function(m) {
       var inp = tr.querySelector('input[data-role=' + m + ']');
       stats[g][m + 'in'] += +inp.value || 0;
       stats[g][m + 't'] += +tr.dataset[m + 't'];
-      stats[g][m + 's'] += +tr.dataset[m + 's'];
       var w = inp.closest('.inwrap');
       w.querySelector('.ntext').textContent = inp.value || '0';
     });
+  });
+  // 1.5) 阶段目标直接取集团汇总行 data-*s（集团合计口径四舍五入，非逐店累加）
+  document.querySelectorAll('#dealer-body tr.row-group').forEach(function(tr) {
+    var g = tr.dataset.group;
+    MODELS.forEach(function(m) { stats[g][m + 's'] = +tr.dataset[m + 's']; });
   });
   // 2) 按集团合并口径计算超标与奖励，更新集团汇总行
   var gBonus = {}, gOver = {};
